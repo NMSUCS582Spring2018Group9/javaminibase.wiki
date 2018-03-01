@@ -1,3 +1,6 @@
+# Goal (Phase II)
+The goal of this phase is to implement the basic functionalities of a column-oriented DBMS in **Minibase**.
+
 # Deliverables (Phase II)
 
 You have to submit the following before the deadline:
